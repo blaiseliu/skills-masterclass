@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>RealEstateAgents.Api</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.0" />
+    <PackageReference Include="Microsoft.SemanticKernel" Version="1.10.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.9.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\RealEstateAgents.Core\RealEstateAgents.Core.csproj" />
+    <ProjectReference Include="..\RealEstateAgents.Tools\RealEstateAgents.Tools.csproj" />
+    <ProjectReference Include="..\RealEstateAgents.Memory\RealEstateAgents.Memory.csproj" />
+    <ProjectReference Include="..\RealEstateAgents.Compliance\RealEstateAgents.Compliance.csproj" />
+  </ItemGroup>
+
+</Project>

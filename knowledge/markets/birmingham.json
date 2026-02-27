@@ -1,0 +1,70 @@
+{
+  "market": "Birmingham Metro",
+  "state": "AL",
+  "description": "Birmingham-Hoover metropolitan area including Jefferson and Shelby counties",
+  "statistics": {
+    "population": 1120000,
+    "population_growth": 0.012,
+    "job_growth": 0.015,
+    "median_home_price": 225000,
+    "median_rent": 1450,
+    "average_cap_rate": 0.075,
+    "price_to_rent_ratio": 12.9,
+    "average_days_on_market": 35
+  },
+  "target_areas": {
+    "highland_park": {
+      "zip_codes": ["35205", "35213"],
+      "description": "Historic area with strong rental demand",
+      "median_price": 275000,
+      "median_rent": 1650,
+      "appreciation_rate": 0.04,
+      "risk_level": "low"
+    },
+    "homewood": {
+      "zip_codes": ["35209"],
+      "description": "Family-friendly area with good schools",
+      "median_price": 325000,
+      "median_rent": 1800,
+      "appreciation_rate": 0.045,
+      "risk_level": "low"
+    },
+    "vestavia": {
+      "zip_codes": ["35216", "35242"],
+      "description": "Suburban area with stable appreciation",
+      "median_price": 295000,
+      "median_rent": 1550,
+      "appreciation_rate": 0.035,
+      "risk_level": "low"
+    }
+  },
+  "avoid_areas": {
+    "fairfield": {
+      "zip_codes": ["35064"],
+      "reason": "Declining population, low appreciation"
+    },
+    "bessemer": {
+      "zip_codes": ["35020"],
+      "reason": "High vacancy rates, limited demand"
+    }
+  },
+  "market_trends": {
+    "rent_trend": 0.03,
+    "price_trend": 0.025,
+    "vacancy_rate": 0.07,
+    "absorption_rate": 0.85
+  },
+  "major_employers": [
+    "UAB (University of Alabama at Birmingham)",
+    "Regions Financial",
+    "Southern Company",
+    "Children's Hospital",
+    "Honda Manufacturing"
+  ],
+  "economic_indicators": {
+    "unemployment_rate": 0.038,
+    "gdp_growth": 0.025,
+    "median_income": 58000
+  },
+  "last_updated": "2024-01-15"
+}

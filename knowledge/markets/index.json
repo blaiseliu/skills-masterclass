@@ -1,0 +1,19 @@
+{
+  "markets": {
+    "atlanta": {
+      "states": ["GA"],
+      "zip_prefixes": ["303", "302"],
+      "data_file": "atlanta_metro.json"
+    },
+    "birmingham": {
+      "states": ["AL"],
+      "zip_prefixes": ["352"],
+      "data_file": "birmingham.json"
+    }
+  },
+  "default_criteria": {
+    "min_cap_rate": 0.06,
+    "max_price": 300000,
+    "min_cash_flow": 200
+  }
+}

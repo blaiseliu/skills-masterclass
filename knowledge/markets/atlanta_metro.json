@@ -1,0 +1,71 @@
+{
+  "market": "Atlanta Metro",
+  "state": "GA",
+  "description": "Atlanta metropolitan area including Fulton, DeKalb, Cobb, Gwinnett counties",
+  "statistics": {
+    "population": 6063000,
+    "population_growth": 0.023,
+    "job_growth": 0.018,
+    "median_home_price": 385000,
+    "median_rent": 1850,
+    "average_cap_rate": 0.065,
+    "price_to_rent_ratio": 17.3,
+    "average_days_on_market": 28
+  },
+  "target_areas": {
+    "westside": {
+      "zip_codes": ["30318", "30314", "30310"],
+      "description": "Westside neighborhoods with strong appreciation potential",
+      "median_price": 285000,
+      "median_rent": 1650,
+      "appreciation_rate": 0.08,
+      "risk_level": "medium"
+    },
+    "southside": {
+      "zip_codes": ["30315", "30354", "30310"],
+      "description": "Affordable entry point with cash flow focus",
+      "median_price": 195000,
+      "median_rent": 1400,
+      "appreciation_rate": 0.05,
+      "risk_level": "medium-high"
+    },
+    "east_atlanta": {
+      "zip_codes": ["30316", "30317"],
+      "description": "Gentrifying area with good appreciation",
+      "median_price": 375000,
+      "median_rent": 1900,
+      "appreciation_rate": 0.09,
+      "risk_level": "low-medium"
+    }
+  },
+  "avoid_areas": {
+    "buckhead": {
+      "zip_codes": ["30305", "30326", "30327"],
+      "reason": "Price exceeds investment criteria"
+    },
+    "downtown": {
+      "zip_codes": ["30303"],
+      "reason": "High vacancy, low appreciation"
+    }
+  },
+  "market_trends": {
+    "rent_trend": 0.04,
+    "price_trend": 0.03,
+    "vacancy_rate": 0.055,
+    "absorption_rate": 0.92
+  },
+  "major_employers": [
+    "Delta Air Lines",
+    "Coca-Cola",
+    "Home Depot",
+    "UPS",
+    "Emory University",
+    "Georgia Tech"
+  ],
+  "economic_indicators": {
+    "unemployment_rate": 0.032,
+    "gdp_growth": 0.035,
+    "median_income": 72000
+  },
+  "last_updated": "2024-01-15"
+}
